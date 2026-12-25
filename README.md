@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="cyber.webp" alt="cyberlogo" width="320"/>
   <img src="Cyber%20ninjas.svg" alt="CyberNinjas Text Logo" width="320" />
 </div>#
 CyberNinjas - Network Traffic & Security Analysis Suite
